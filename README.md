@@ -93,6 +93,7 @@
 - (*AAAI'24*) Graph of thoughts: Solving elaborate problems with large language models [[📝 Paper](https://arxiv.org/abs/2308.09687)] [[💻 Code](https://github.com/spcl/graph-of-thoughts)]
 - (*ICML'25*) Forest-of-Thought: Scaling Test-Time Compute for Enhancing LLM Reasoning [[📝 Paper](https://arxiv.org/abs/2412.09078)] [[💻 Code](https://github.com/iamhankai/Forest-of-Thought)]
 - (*NeurIPS'24*) AIDE: An Automatic Data Science Agent [[📝 Paper](https://arxiv.org/abs/2502.13138)] [[💻 Code](https://github.com/WecoAI/aideml)]
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 24.57M+ structured CSV datasets across 140+ families via REST API and MCP.
 
 ##### （3）🔧 Reasoning-Based Approaches 
 - (*EMNLP’25*) START: Self‑taught Reasoner with Tools [[📝 Paper](https://arxiv.org/abs/2503.04625)]
