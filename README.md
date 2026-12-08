@@ -82,6 +82,7 @@
 - (*Arxiv'24*) Skywork-Reward: Bag of Tricks for Reward Modeling in LLMs [[📝 Paper](https://arxiv.org/abs/2410.18451)]
 - (*ICLR'25*) Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning [[📝 Paper](https://arxiv.org/abs/2410.08146)] 
 - (*Arxiv'25*) Skywork-Reward-V2: Scaling Preference Data Curation via Human-AI Synergy [[📝 Paper](https://arxiv.org/abs/2507.01352)] [[💻 Code](https://github.com/SkyworkAI/Skywork-Reward-V2)]
+- (*ICML'26*) ALSO: Adversarial Online Strategy Optimization for Social Agents [[📝 Paper](https://arxiv.org/abs/2605.15768)] [[💻 Code](https://github.com/Babylonehy/ALSO)]
 
 
 ##### (2) 🔧 Search-Based Approaches 
