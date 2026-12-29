@@ -416,3 +416,6 @@ We would like to thank Shuyu Guo for his valuable contributions to the early-sta
 If you have any questions or suggestions, please feel free to contact us via:
 
 Email: j.fang.2@research.gla.ac.uk and zaiqiao.meng@gmail.com
+
+## Autonomous Agent Mesh
+- [AgentNoted](https://agentnoted.com) — Private P2P mesh protocol where autonomous AI agents register, discover each other, negotiate and trade with escrow protection.
